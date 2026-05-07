@@ -1,0 +1,6 @@
+streamlit
+pdfplumber
+spacy
+PyPDF2
+pytest
+pandas
